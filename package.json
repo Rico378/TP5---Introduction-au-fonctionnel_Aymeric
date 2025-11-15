@@ -1,0 +1,17 @@
+{
+    "name": "tp-fonctionnel",
+    "version": "1.0.0",
+    "main": "src/tp-fonctionnel.ts",
+    "scripts": {
+        "start": "ts-node src/tp-fonctionnel.ts"
+    },
+    "devDependencies": {
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.3"
+    },
+    "description": "",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
